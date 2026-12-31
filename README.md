@@ -1,6 +1,6 @@
 # Radar 33
 
-Simulación de una cartera con **750 € ficticios**, del 26/12/2026 al 26/12/2027. Revisa 130 empresas, compra y vende sola según reglas fijas, y publica el resultado en una página web.
+Simulación de una cartera con **750 € ficticios**, del 26/12/2026 al 26/12/2027. Revisa 130 empresas y cuatro candidatas a «próxima Nextil», compra y vende sola según reglas fijas, y publica el resultado en una página web.
 
 **No usa dinero real ni puede enviar órdenes a ningún bróker. No es asesoramiento financiero.**
 
@@ -24,6 +24,9 @@ Para pararlo: **Actions → Radar 33 → ··· → Disable workflow**.
 `CAPITAL` es la base para calcular la rentabilidad. No lo cambies con la simulación en marcha.
 
 Precios de Yahoo Finance, con posible retraso y sin garantía. Sin impuestos ni dividendos. Si la fuente no da la deuda total, se estima como capital invertido menos patrimonio.
+
+## Próximas Nextil
+Hasta un 10 % de la cartera, medido al comprar, va a empresas europeas en recuperación elegidas a mano. Están en `semillero.json` y sus reglas, en `semillero.py`: `PESO` (máximo del grupo), `STOP` (límite de pérdida) y `MARGEN` (desviación admitida frente al precio estudiado). Cada empresa se compra una sola vez.
 
 ## Tesis de inversión
 Cada compra y cada venta genera una explicación didáctica en la pestaña **Tesis**: qué hace la empresa, por qué parecía barata, qué puede salir mal y cuándo se vendería. En las ventas añade el resultado y qué se aprende. Las escribe `tesis.py` con los datos usados por el bot; `empresas.txt` contiene la descripción de cada empresa.
