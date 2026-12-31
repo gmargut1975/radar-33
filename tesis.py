@@ -42,7 +42,7 @@ def compra(x,precio,importe,total,stamp,num,tarde=False):
  if hace:S.append(['Qué hace la empresa',f'{nombre} {hace}.'])
  S.append(['La idea',f'{nombre} gana dinero y sus ventas y beneficios han crecido en los últimos tres años, pero '+(f'su acción cuesta un {n(cae,0)} % menos que en su mejor momento del último año. ' if cae>=15 else 'su precio sigue siendo bajo comparado con lo que gana. ')+'Compramos porque pensamos que el mercado puede estar siendo demasiado pesimista.'])
  S.append(['Por qué parece barata',f'Pagamos unos {n(x["pe"])} € por cada euro que gana al año. El bot toma 18 € como precio razonable, así que compra con un margen del {n(x["a"],0)} %. Ese 18 es una suposición igual para todas, no una verdad: algunas empresas merecen menos.'])
- deuda='no tiene deuda' if x['d']==0 else f'debe {n(100*x["d"],0)} € por cada 100 € de patrimonio'
+ deuda=('no parece tener deuda' if x['d']==0 else f'debe {n(100*x["d"],0)} € por cada 100 € de patrimonio')+(' (deuda estimada, porque la fuente no la daba)' if x.get('deuda_estimada') else '')
  S.append(['Por qué parece un buen negocio',f'Gana unos {n(x["r"],0)} € al año por cada 100 € invertidos en su negocio. De cada 100 € que vende, {n(x["m"],0)} € quedan como beneficio de su actividad. Sus ventas crecen un {n(x["s"])} % anual y su beneficio por acción, un {n(x["e"])} %. Además, {deuda} y generó caja en {x["flows"]} de los últimos 4 años.'])
  bien=[t for v,t in zip(x['signals'],['cotiza por encima de su media de 20 días','cotiza por encima de su media de 50 días','su último mínimo es más alto que el anterior','hay más volumen en los días de subida','la caída está perdiendo fuerza']) if v]
  fallo=x.get('note','')

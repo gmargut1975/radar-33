@@ -17,16 +17,18 @@ def accounts(t):
    for z in i.get(k) or []:
     if z and z.get('reportedValue',{}).get('raw')!=None:data.setdefault(k,{}).setdefault(z['asOfDate'],z)
  add(get(path))
- # Yahoo devuelve a veces cuentas incompletas: se repite y se combinan las respuestas
- for host in ('query2','query1'):
-  end=max(data['annualOperatingRevenue'],default='')
-  if end and all(end in v for v in data.values()):break
+ ok=lambda:bool(data['annualOperatingRevenue']) and all(max(data['annualOperatingRevenue']) in v for v in data.values())
+ def estimate():
+  # Si falta la deuda total: capital invertido - patrimonio (no incluye alquileres)
+  for d,c in data['annualInvestedCapital'].items():
+   q=data['annualStockholdersEquity'].get(d)
+   if q and d not in data['annualTotalDebt'] and q.get('currencyCode')==c.get('currencyCode'):
+    data['annualTotalDebt'][d]=dict(c,reportedValue={'raw':max(0,c['reportedValue']['raw']-q['reportedValue']['raw'])},estimated=True)
+ if not ok():
   time.sleep(.6)
-  try:add(json.loads(read(base.replace('query1',host)+path+('&region=ES&lang=es-ES' if host=='query2' else '&region=HK&lang=en-US'))))
+  try:add(json.loads(read(base.replace('query1','query2')+path)))
   except Exception:pass
- end=max(data['annualOperatingRevenue'],default='')
- falta=[k[6:] for k,v in data.items() if end not in v]
- if falta:print('CUENTAS',t,end,'falta',*falta,'|',{k[6:]:max(v,default='') for k,v in data.items() if end not in v})
+  estimate()
  return [{'meta':{'type':[k]},k:[v[d] for d in sorted(v)]} for k,v in data.items()]
 
 cache={}
@@ -87,7 +89,7 @@ def evaluate(t):
   if not 0<=tax<=1:raise ValueError('Tipo fiscal atípico')
   out.update(latest=100*(net/n*v(6,years[-2])/v(5,years[-2])-1) if v(5,years[-2])>0 else None)
   eps=net/n*fx
-  out.update(cur=cur,fx=fx,eps=eps,r=200*op*(1-tax)/(cap+v(7,years[-2])),m=100*op/rev,d=debt/equity,s=100*((rev/v(0,years[0]))**(1/3)-1),e=100*((net/n*v(6,years[0])/v(5,years[0]))**(1/3)-1),pe=p/eps,fc=p*n/fcf/fx,flows=sum(v(4,y)>0 for y in years))
+  out.update(cur=cur,fx=fx,eps=eps,r=200*op*(1-tax)/(cap+v(7,years[-2])),m=100*op/rev,d=debt/equity,deuda_estimada=bool(series['TotalDebt'][end].get('estimated')),s=100*((rev/v(0,years[0]))**(1/3)-1),e=100*((net/n*v(6,years[0])/v(5,years[0]))**(1/3)-1),pe=p/eps,fc=p*n/fcf/fx,flows=sum(v(4,y)>0 for y in years))
  except ValueError as ex:out['error']=str(ex)[:70]
  except Exception as ex:
   out['error']='Fuente incompleta o no disponible'
