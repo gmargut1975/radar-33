@@ -1,0 +1,56 @@
+name: Radar 33
+on:
+  schedule:
+    - cron: '7,37 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: radar33
+  cancel-in-progress: false
+env:
+  TZ: Europe/Madrid
+jobs:
+  revisar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.web.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+      - name: Revisar el mercado y operar en la simulación
+        run: |
+          if python gestor.py > salida.log 2>&1; then
+            cat salida.log
+          elif grep -q 'no responde' salida.log; then
+            echo '::warning::La fuente de precios no responde. Se conserva la cartera sin cambios.'
+          else
+            cat salida.log; exit 1
+          fi
+          rm -f salida.log
+      - name: Guardar la cartera
+        run: |
+          git config user.name 'Radar 33'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add cartera.json Radar33.html
+          if ! git diff --cached --quiet; then
+            git commit -m "Revisión $(date '+%Y-%m-%d %H:%M')"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+          mkdir -p _site && cp Radar33.html _site/index.html
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+      - id: web
+        uses: actions/deploy-pages@v5
