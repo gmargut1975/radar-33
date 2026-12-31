@@ -35,6 +35,8 @@ def manage(s,rows,today,stamp=None):
   t=x['t']
   if t not in pos:continue
   i=pos[t];i['flag']='Último valor disponible'
+  for d,f in x.get('splits',[]):
+   if d>i['entry'] and d not in i.get('splits',[]):i['qty']*=f;i['price']/=f;i.setdefault('splits',[]).append(d)
   try:p=euro(x)
   except Exception:continue
   if not p>0 or abs(p/i['price']-1)>.45:continue

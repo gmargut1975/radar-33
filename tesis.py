@@ -51,6 +51,7 @@ def compra(x,precio,importe,total,stamp,num,tarde=False):
  if caja<60:R.append(f'Solo {n(caja,0)} € de cada 100 € de beneficio acaban en caja, y conviene entender por qué.')
  if x['d']>.6:R.append('Su deuda es apreciable y pesaría más si bajasen los beneficios.')
  if x['e']>40 or (x.get('latest') or 0)>60:R.append('Su beneficio ha crecido muchísimo; quizá por algo puntual que la hace parecer más barata de lo que es.')
+ if x.get('fy'):R.append(f'Las cifras son de las cuentas anuales cerradas el {"/".join(reversed(x["fy"].split("-")))}. Si los beneficios han bajado desde entonces, está menos barata de lo que parece.')
  R.append('El bot no lee noticias ni sabe por qué el mercado la valora tan poco. Con dinero real, averiguarlo sería el primer paso.')
  S.append(['Qué puede salir mal',' '.join(R)])
  S.append(['Cuándo venderíamos',f'Si el precio llega a 18 veces el beneficio, hoy unos {eur(objetivo)} por acción frente a {eur(precio)} de ahora. También si empeoran la deuda, la rentabilidad, el crecimiento o la caja, aunque sea con pérdidas. No es una previsión: puede no llegar nunca.'])

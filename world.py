@@ -37,8 +37,9 @@ def memo(k,fn,ttl=1800):
  return cache[k][1]
 def chart(t):
  def run():
-  x=get('v8/finance/chart/'+t+'?range=1y&interval=1d')['chart']['result'][0]
+  x=get('v8/finance/chart/'+t+'?range=1y&interval=1d&events=split')['chart']['result'][0]
   m=x['meta']
+  m['splits']=[[time.strftime('%Y-%m-%d',time.gmtime(z['date'])),z['numerator']/z['denominator']] for z in (x.get('events') or {}).get('splits',{}).values() if z.get('denominator')]
   if time.time()-m['regularMarketTime']>864000:raise ValueError('Cotización antigua')
   q=x['indicators']['quote'][0]
   pairs=[(d,z,b or 0) for d,z,b in zip(x['timestamp'],q['close'],q['volume']) if z and d>=m['regularMarketTime']-364*86400]
@@ -66,6 +67,7 @@ def evaluate(t):
   unit,div={'GBp':('GBP',100),'ZAc':('ZAR',100),'ILA':('ILS',100)}.get(m['currency'],(m['currency'],1))
   p=m['regularMarketPrice']/div
   out.update(name=m.get('longName') or m.get('shortName') or t,p=p,unit=unit,day=time.strftime('%Y-%m-%d',time.gmtime(m['regularMarketTime'])),trend=round(100*(p*div*200/sum(close[-200:])-1),1) if len(close)>=200 else None)
+  out['splits']=m.get('splits',[])
   if 'tech' not in m:raise ValueError('Historial insuficiente')
   out.update(m['tech'])
   out.update(hi=out['hi']/div,lo=out['lo']/div)
@@ -74,6 +76,7 @@ def evaluate(t):
   end=max(series['OperatingRevenue'])
   out.update(fy=end)
   if (dt.date.today()-dt.date.fromisoformat(end)).days>550:raise ValueError('Cuentas antiguas')
+  if any(d>end for d,_ in out['splits']):raise ValueError('Desdoblamiento reciente: número de acciones sin actualizar')
   years=sorted(series['OperatingRevenue'])[-4:]
   if len(years)!=4 or int(end[:4])-int(years[0][:4])!=3:raise ValueError('Faltan cuatro ejercicios')
   cur=series['OperatingRevenue'][end]['currencyCode']
