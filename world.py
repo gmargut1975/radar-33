@@ -22,8 +22,11 @@ def accounts(t):
   end=max(data['annualOperatingRevenue'],default='')
   if end and all(end in v for v in data.values()):break
   time.sleep(.6)
-  try:add(json.loads(read(base.replace('query1',host)+path)))
+  try:add(json.loads(read(base.replace('query1',host)+path+('&region=ES&lang=es-ES' if host=='query2' else '&region=HK&lang=en-US'))))
   except Exception:pass
+ end=max(data['annualOperatingRevenue'],default='')
+ falta=[k[6:] for k,v in data.items() if end not in v]
+ if falta:print('CUENTAS',t,end,'falta',*falta,'|',{k[6:]:max(v,default='') for k,v in data.items() if end not in v})
  return [{'meta':{'type':[k]},k:[v[d] for d in sorted(v)]} for k,v in data.items()]
 
 cache={}
