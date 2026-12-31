@@ -87,7 +87,7 @@ def evaluate(t):
   fx=1
   if cur!=unit:fx=chart(cur+unit+'=X')[0]['regularMarketPrice']
   rev,op,debt,equity,fcf,net,n,cap,tax=map(v,range(9))
-  out.update(fcf=fcf,equity=equity)
+  out.update(fcf=fcf,equity=equity,net=net,titulos=n)
   if min(equity,net,fcf)<=0:out['bad']=True
   if min(equity,net,fcf,n,cap,rev,v(5,years[0]),v(6,years[0]),v(0,years[0]),v(7,years[-2]))<=0 or debt<0:raise ValueError('Base, patrimonio, beneficio o flujo no positivos')
   if not 0<=tax<=1:raise ValueError('Tipo fiscal atípico')

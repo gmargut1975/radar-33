@@ -26,7 +26,7 @@ Para pararlo: **Actions → Radar 33 → ··· → Disable workflow**.
 Precios de Yahoo Finance, con posible retraso y sin garantía. Sin impuestos ni dividendos. Si la fuente no da la deuda total, se estima como capital invertido menos patrimonio.
 
 ## Próximas Nextil
-Hasta un 10 % de la cartera, medido al comprar, va a empresas europeas en recuperación elegidas a mano. Están en `semillero.json` y sus reglas, en `semillero.py`: `PESO` (máximo del grupo), `STOP` (límite de pérdida) y `MARGEN` (desviación admitida frente al precio estudiado). Cada empresa se compra una sola vez.
+Empresas europeas en recuperación elegidas a mano (`semillero.json`), con normativa propia (`semillero.py`, lista `NORMAS`). El objetivo del grupo, entre el 10 % y el 40 %, está en `ajustes.json` y se cambia desde la pestaña **Porcentaje** de la web o en **Actions → Cambiar porcentaje → Run workflow**. Subirlo compra con el efectivo libre; bajarlo no vende nada. Si cambias una regla en el código, cambia también su texto en `NORMAS`.
 
 ## Tesis de inversión
 Cada compra y cada venta genera una explicación didáctica en la pestaña **Tesis**: qué hace la empresa, por qué parecía barata, qué puede salir mal y cuándo se vendería. En las ventas añade el resultado y qué se aprende. Las escribe `tesis.py` con los datos usados por el bot; `empresas.txt` contiene la descripción de cada empresa.
