@@ -1,9 +1,9 @@
 {
-  "cash": 469.9416,
+  "cash": 394.79419999999993,
   "pos": {
     "NICE.TA": {
       "qty": 0.8256596106343466,
-      "price": 80.0488,
+      "price": 80.3313,
       "cost": 66.4,
       "entry": "2026-12-31",
       "day": "2026-12-31",
@@ -27,7 +27,7 @@
     },
     "NOVO-B.CO": {
       "qty": 1.1610782671944249,
-      "price": 37.835519999999995,
+      "price": 37.86384,
       "cost": 43.93,
       "entry": "2026-12-30",
       "day": "2026-12-30",
@@ -35,7 +35,7 @@
     },
     "QCOM": {
       "qty": 0.2681475920293373,
-      "price": 151.243992,
+      "price": 151.22618400000002,
       "cost": 40.58,
       "entry": "2026-12-30",
       "day": "2026-12-31",
@@ -48,6 +48,46 @@
       "entry": "2026-12-31",
       "day": "2026-12-31",
       "flag": "Mantener"
+    },
+    "KOA.OL": {
+      "qty": 92.86330165211443,
+      "price": 0.201802,
+      "cost": 18.74,
+      "entry": "2026-12-30",
+      "day": "2026-12-30",
+      "flag": "Entrada",
+      "semilla": true,
+      "fy": "2025-12-31"
+    },
+    "SKB.DE": {
+      "qty": 2.3164400494437576,
+      "price": 8.09,
+      "cost": 18.74,
+      "entry": "2026-12-30",
+      "day": "2026-12-30",
+      "flag": "Entrada",
+      "semilla": true,
+      "fy": "2025-12-31"
+    },
+    "SGL.DE": {
+      "qty": 3.7479999999999998,
+      "price": 5.0,
+      "cost": 18.74,
+      "entry": "2026-12-30",
+      "day": "2026-12-30",
+      "flag": "Entrada",
+      "semilla": true,
+      "fy": "2025-12-31"
+    },
+    "OHLA.MC": {
+      "qty": 4.5651644336175385,
+      "price": 4.105,
+      "cost": 18.74,
+      "entry": "2026-12-31",
+      "day": "2026-12-31",
+      "flag": "Entrada",
+      "semilla": true,
+      "fy": "2025-12-31"
     }
   },
   "log": [
@@ -110,6 +150,46 @@
       30.389954999999997,
       33.62,
       "77 puntos \u00b7 margen 24.6 % \u00b7 peso objetivo 4.49 % \u00b7 fallo tolerado: ca\u00edda fuera del 15\u201345 % \u00b7 comisi\u00f3n 0.084 \u20ac"
+    ],
+    [
+      "2026-12-31 16:51",
+      "2026-12-30",
+      "Compra",
+      "KOA.OL",
+      92.86330165211443,
+      0.201802,
+      18.74,
+      "Pr\u00f3ximas Nextil \u00b7 2.4 % de la cartera \u00b7 comisi\u00f3n 0.047 \u20ac"
+    ],
+    [
+      "2026-12-31 16:51",
+      "2026-12-30",
+      "Compra",
+      "SKB.DE",
+      2.3164400494437576,
+      8.09,
+      18.74,
+      "Pr\u00f3ximas Nextil \u00b7 2.4 % de la cartera \u00b7 comisi\u00f3n 0.047 \u20ac"
+    ],
+    [
+      "2026-12-31 16:51",
+      "2026-12-30",
+      "Compra",
+      "SGL.DE",
+      3.7479999999999998,
+      5.0,
+      18.74,
+      "Pr\u00f3ximas Nextil \u00b7 2.4 % de la cartera \u00b7 comisi\u00f3n 0.047 \u20ac"
+    ],
+    [
+      "2026-12-31 16:51",
+      "2026-12-31",
+      "Compra",
+      "OHLA.MC",
+      4.5651644336175385,
+      4.105,
+      18.74,
+      "Pr\u00f3ximas Nextil \u00b7 2.4 % de la cartera \u00b7 comisi\u00f3n 0.047 \u20ac"
     ]
   ],
   "series": {
@@ -118,7 +198,7 @@
     "2026-12-28": 750,
     "2026-12-29": 750,
     "2026-12-30": 750,
-    "2026-12-31": 749.5344944308503
+    "2026-12-31": 749.6084498350624
   },
   "tesis": [
     {
@@ -408,6 +488,188 @@
           "Esta explicaci\u00f3n se escribi\u00f3 despu\u00e9s de la compra. Las cifras de la empresa son del 2026-12-31 12:16 y pueden variar un poco respecto a las del momento de comprar."
         ]
       ]
+    },
+    {
+      "tipo": "Compra",
+      "t": "KOA.OL",
+      "nombre": "Kongsberg Automotive",
+      "fecha": "2026-12-31 16:51",
+      "s": [
+        [
+          "Qu\u00e9 hace la empresa",
+          "Kongsberg Automotive fabrica componentes para camiones, coches y veh\u00edculos pesados, como sistemas de cambio y conexiones de aire."
+        ],
+        [
+          "La idea",
+          "Forma parte de \u00abPr\u00f3ximas Nextil\u00bb: empresas que lo han pasado mal y empiezan a recuperarse. Aqu\u00ed no compramos calidad probada, sino una mejora que todav\u00eda puede fallar."
+        ],
+        [
+          "Qu\u00e9 est\u00e1 cambiando",
+          "Entre enero y septiembre de 2026 gan\u00f3 16,8 millones de euros, tras perder 2,6 un a\u00f1o antes. Su deuda neta baj\u00f3 a 1,5 veces el EBITDA."
+        ],
+        [
+          "Cu\u00e1nto se paga",
+          "Vale en bolsa unos 180 millones de euros, cerca de 9 veces su beneficio, y la acci\u00f3n apenas se ha movido en un a\u00f1o."
+        ],
+        [
+          "Qu\u00e9 puede salir mal",
+          "La caja todav\u00eda es escasa: el efectivo solo aument\u00f3 1,8 millones en nueve meses. Depende adem\u00e1s del ciclo de los camiones."
+        ],
+        [
+          "Cu\u00e1ndo vender\u00edamos",
+          "Si pierde un 30 % (unos 0,14 \u20ac por acci\u00f3n) o si las pr\u00f3ximas cuentas anuales muestran flujo de caja o patrimonio negativos. No vende solo porque haya subido."
+        ],
+        [
+          "Cu\u00e1nto invertimos",
+          "18,74 \u20ac, el 2,5 % de la cartera. Todo el grupo se limita al 10 % al comprar, a partes iguales."
+        ],
+        [
+          "Para aprender \u00b7 Sesgo del superviviente",
+          "Recordamos a Nextil porque sali\u00f3 bien. Por cada una as\u00ed hay otras que se quedaron por el camino; por eso el grupo es peque\u00f1o y est\u00e1 repartido."
+        ],
+        [
+          "Nota",
+          "Selecci\u00f3n manual del 31/12/2026 con resultados publicados y prensa. El bot no la actualiza ni lee noticias."
+        ]
+      ]
+    },
+    {
+      "tipo": "Compra",
+      "t": "SKB.DE",
+      "nombre": "Koenig & Bauer",
+      "fecha": "2026-12-31 16:51",
+      "s": [
+        [
+          "Qu\u00e9 hace la empresa",
+          "Koenig & Bauer fabrica m\u00e1quinas de imprimir, sobre todo para envases y billetes."
+        ],
+        [
+          "La idea",
+          "Forma parte de \u00abPr\u00f3ximas Nextil\u00bb: empresas que lo han pasado mal y empiezan a recuperarse. Aqu\u00ed no compramos calidad probada, sino una mejora que todav\u00eda puede fallar."
+        ],
+        [
+          "Qu\u00e9 est\u00e1 cambiando",
+          "Su flujo de caja libre pas\u00f3 de -61,9 a +30,6 millones de euros en los nueve primeros meses de 2026, y su cartera de pedidos ronda los 1.100 millones."
+        ],
+        [
+          "Cu\u00e1nto se paga",
+          "Vale en bolsa unos 130 millones de euros, cerca de la mitad de su patrimonio contable."
+        ],
+        [
+          "Qu\u00e9 puede salir mal",
+          "Es la m\u00e1s temprana: segu\u00eda perdiendo 26 millones hasta septiembre. Parte de la caja son anticipos de clientes, que luego hay que servir."
+        ],
+        [
+          "Cu\u00e1ndo vender\u00edamos",
+          "Si pierde un 30 % (unos 5,66 \u20ac por acci\u00f3n) o si las pr\u00f3ximas cuentas anuales muestran flujo de caja o patrimonio negativos. No vende solo porque haya subido."
+        ],
+        [
+          "Cu\u00e1nto invertimos",
+          "18,74 \u20ac, el 2,5 % de la cartera. Todo el grupo se limita al 10 % al comprar, a partes iguales."
+        ],
+        [
+          "Para aprender \u00b7 Sesgo del superviviente",
+          "Recordamos a Nextil porque sali\u00f3 bien. Por cada una as\u00ed hay otras que se quedaron por el camino; por eso el grupo es peque\u00f1o y est\u00e1 repartido."
+        ],
+        [
+          "Nota",
+          "Selecci\u00f3n manual del 31/12/2026 con resultados publicados y prensa. El bot no la actualiza ni lee noticias."
+        ]
+      ]
+    },
+    {
+      "tipo": "Compra",
+      "t": "SGL.DE",
+      "nombre": "SGL Carbon",
+      "fecha": "2026-12-31 16:51",
+      "s": [
+        [
+          "Qu\u00e9 hace la empresa",
+          "SGL Carbon fabrica productos de grafito y fibra de carbono para chips, energ\u00eda e industria."
+        ],
+        [
+          "La idea",
+          "Forma parte de \u00abPr\u00f3ximas Nextil\u00bb: empresas que lo han pasado mal y empiezan a recuperarse. Aqu\u00ed no compramos calidad probada, sino una mejora que todav\u00eda puede fallar."
+        ],
+        [
+          "Qu\u00e9 est\u00e1 cambiando",
+          "Cerr\u00f3 negocios con p\u00e9rdidas, volvi\u00f3 a ganar dinero en 2026 y gener\u00f3 38 millones de euros de flujo de caja libre en nueve meses. Su deuda es de 0,6 veces el EBITDA."
+        ],
+        [
+          "Cu\u00e1nto se paga",
+          "Vale en bolsa unos 590 millones de euros. Ya ha subido m\u00e1s de un 60 % en un a\u00f1o, as\u00ed que parte de la mejora est\u00e1 en el precio."
+        ],
+        [
+          "Qu\u00e9 puede salir mal",
+          "Cobr\u00f3 30,4 millones en compensaciones de clientes de chips que quiz\u00e1 no se repitan, y sus ventas han ca\u00eddo un 9 %."
+        ],
+        [
+          "Cu\u00e1ndo vender\u00edamos",
+          "Si pierde un 30 % (unos 3,50 \u20ac por acci\u00f3n) o si las pr\u00f3ximas cuentas anuales muestran flujo de caja o patrimonio negativos. No vende solo porque haya subido."
+        ],
+        [
+          "Cu\u00e1nto invertimos",
+          "18,74 \u20ac, el 2,5 % de la cartera. Todo el grupo se limita al 10 % al comprar, a partes iguales."
+        ],
+        [
+          "Para aprender \u00b7 Sesgo del superviviente",
+          "Recordamos a Nextil porque sali\u00f3 bien. Por cada una as\u00ed hay otras que se quedaron por el camino; por eso el grupo es peque\u00f1o y est\u00e1 repartido."
+        ],
+        [
+          "Nota",
+          "Selecci\u00f3n manual del 31/12/2026 con resultados publicados y prensa. El bot no la actualiza ni lee noticias."
+        ]
+      ]
+    },
+    {
+      "tipo": "Compra",
+      "t": "OHLA.MC",
+      "nombre": "OHLA",
+      "fecha": "2026-12-31 16:51",
+      "s": [
+        [
+          "Qu\u00e9 hace la empresa",
+          "OHLA construye infraestructuras en Europa y Am\u00e9rica."
+        ],
+        [
+          "La idea",
+          "Forma parte de \u00abPr\u00f3ximas Nextil\u00bb: empresas que lo han pasado mal y empiezan a recuperarse. Aqu\u00ed no compramos calidad probada, sino una mejora que todav\u00eda puede fallar."
+        ],
+        [
+          "Qu\u00e9 est\u00e1 cambiando",
+          "Gan\u00f3 0,8 millones de euros hasta septiembre de 2026, tras perder 45,6 un a\u00f1o antes, y ha acordado vender su filial checa por 295 millones."
+        ],
+        [
+          "Cu\u00e1nto se paga",
+          "Vale en bolsa unos 550 millones de euros. En diciembre agrup\u00f3 cada 10 acciones en una."
+        ],
+        [
+          "Qu\u00e9 puede salir mal",
+          "Buena parte de su caja pertenece a obras compartidas con socios. Paga un 9,75 % por su bono y los litigios de obras pueden borrar el beneficio."
+        ],
+        [
+          "Cu\u00e1ndo vender\u00edamos",
+          "Si pierde un 30 % (unos 2,87 \u20ac por acci\u00f3n) o si las pr\u00f3ximas cuentas anuales muestran flujo de caja o patrimonio negativos. No vende solo porque haya subido."
+        ],
+        [
+          "Cu\u00e1nto invertimos",
+          "18,74 \u20ac, el 2,5 % de la cartera. Todo el grupo se limita al 10 % al comprar, a partes iguales."
+        ],
+        [
+          "Para aprender \u00b7 Sesgo del superviviente",
+          "Recordamos a Nextil porque sali\u00f3 bien. Por cada una as\u00ed hay otras que se quedaron por el camino; por eso el grupo es peque\u00f1o y est\u00e1 repartido."
+        ],
+        [
+          "Nota",
+          "Selecci\u00f3n manual del 31/12/2026 con resultados publicados y prensa. El bot no la actualiza ni lee noticias."
+        ]
+      ]
     }
+  ],
+  "semillas": [
+    "KOA.OL",
+    "SKB.DE",
+    "SGL.DE",
+    "OHLA.MC"
   ]
 }
