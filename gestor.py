@@ -61,7 +61,9 @@ def manage(s,rows,today,stamp=None):
  T=s.setdefault('tesis',[])
  for x in rows:
   if x['t'] in pos and 'n' in x and not any(z['t']==x['t'] and z['tipo']=='Compra' for z in T):
-   i=pos[x['t']];T.append(tesis.compra(x,i['cost']/i['qty'],i['cost'],total(),stamp or today,len(T),True))
+   i=pos[x['t']];motivo=next((l[-1] for l in reversed(s['log']) if l[3]==x['t'] and l[2]=='Compra'),'')
+   x=dict(x,note=motivo.split('fallo tolerado: ')[1].split(' · ')[0] if 'fallo tolerado: ' in motivo else '')
+   T.append(tesis.compra(x,i['cost']/i['qty'],i['cost'],total(),stamp or today,len(T),True))
  s['series'][today]=total()
 def render(s,rows,today,stamp=None):
  money=lambda v:f'{v:.2f} €'.replace('.',',')

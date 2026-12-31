@@ -71,7 +71,9 @@ def evaluate(t):
   eps=net/n*fx
   out.update(cur=cur,fx=fx,eps=eps,r=200*op*(1-tax)/(cap+v(7,years[-2])),m=100*op/rev,d=debt/equity,s=100*((rev/v(0,years[0]))**(1/3)-1),e=100*((net/n*v(6,years[0])/v(5,years[0]))**(1/3)-1),pe=p/eps,fc=p*n/fcf/fx,flows=sum(v(4,y)>0 for y in years))
  except ValueError as ex:out['error']=str(ex)[:70]
- except Exception:out['error']='Fuente incompleta o no disponible'
+ except Exception as ex:
+  out['error']='Fuente incompleta o no disponible'
+  print('AVISO',t,type(ex).__name__,str(ex)[:80])
  return out
 def search(q):
  return [[z['symbol'],z.get('longname') or z.get('shortname',''),z.get('exchange',''),z.get('sector','')] for z in get('v1/finance/search?q='+url.quote(q))['quotes'] if z.get('quoteType')=='EQUITY' and re.fullmatch('[A-Z0-9.-]{1,18}',z.get('symbol',''))]

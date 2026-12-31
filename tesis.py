@@ -47,11 +47,11 @@ def compra(x,precio,importe,total,stamp,num,tarde=False):
  bien=[t for v,t in zip(x['signals'],['cotiza por encima de su media de 20 días','cotiza por encima de su media de 50 días','su último mínimo es más alto que el anterior','hay más volumen en los días de subida','la caída está perdiendo fuerza']) if v]
  fallo=x.get('note','')
  S.append(['Por qué ahora',f'Ha subido un {n(sube,0)} % desde su mínimo del último año. '+(f'Señales a favor: {", ".join(bien)}. ' if bien else 'No hay señales claras de recuperación. ')+(f'En contra: no cumple una de las cuatro condiciones técnicas ({fallo}). El bot permite un fallo, pero hace la compra algo menos sólida.' if fallo else 'Cumple las cuatro condiciones técnicas del bot.')])
- R=['El mayor riesgo del sector es '+RIESGOS.get(sector,RIESGOS[''])+'.']
+ R=['Lo que más puede dañar a esta empresa: '+RIESGOS.get(sector,RIESGOS[''])+'.']
  if caja<60:R.append(f'Solo {n(caja,0)} € de cada 100 € de beneficio acaban en caja, y conviene entender por qué.')
  if x['d']>.6:R.append('Su deuda es apreciable y pesaría más si bajasen los beneficios.')
- if x['e']>40 or (x.get('latest') or 0)>60:R.append('Su beneficio ha crecido muchísimo; puede ser algo puntual y hacer que parezca más barata de lo que es.')
- R.append('El bot no lee noticias ni sabe por qué ha caído. Con dinero real, averiguarlo sería el primer paso.')
+ if x['e']>40 or (x.get('latest') or 0)>60:R.append('Su beneficio ha crecido muchísimo; quizá por algo puntual que la hace parecer más barata de lo que es.')
+ R.append('El bot no lee noticias ni sabe por qué el mercado la valora tan poco. Con dinero real, averiguarlo sería el primer paso.')
  S.append(['Qué puede salir mal',' '.join(R)])
  S.append(['Cuándo venderíamos',f'Si el precio llega a 18 veces el beneficio, hoy unos {eur(objetivo)} por acción frente a {eur(precio)} de ahora. También si empeoran la deuda, la rentabilidad, el crecimiento o la caja, aunque sea con pérdidas. No es una previsión: puede no llegar nunca.'])
  S.append(['Cuánto invertimos',f'{eur(importe)}, el {n(100*importe/total)} % de la cartera. Cuantos más puntos ({x["n"]} de 100) y más margen, más compra, con un tope del 10 %.'])
