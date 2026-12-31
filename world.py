@@ -9,7 +9,22 @@ def get(path):
   if getattr(ex,'code',0) in (400,401,403,404,429):raise
   return json.loads(read(base.replace('query1','query2')+path))
 def accounts(t):
- return get('ws/fundamentals-timeseries/v1/finance/timeseries/'+t+'?symbol='+t+'&type='+','.join('annual'+k for k in types)+'&period1=1577836800&period2='+str(int(time.time())))['timeseries']['result']
+ path='ws/fundamentals-timeseries/v1/finance/timeseries/'+t+'?symbol='+t+'&type='+','.join('annual'+k for k in types)+'&period1=1577836800&period2='+str(int(time.time()))
+ data={'annual'+k:{} for k in types}
+ def add(raw):
+  for i in raw['timeseries']['result']:
+   k=i['meta']['type'][0]
+   for z in i.get(k) or []:
+    if z and z.get('reportedValue',{}).get('raw')!=None:data.setdefault(k,{}).setdefault(z['asOfDate'],z)
+ add(get(path))
+ # Yahoo devuelve a veces cuentas incompletas: se repite y se combinan las respuestas
+ for host in ('query2','query1'):
+  end=max(data['annualOperatingRevenue'],default='')
+  if end and all(end in v for v in data.values()):break
+  time.sleep(.6)
+  try:add(json.loads(read(base.replace('query1',host)+path)))
+  except Exception:pass
+ return [{'meta':{'type':[k]},k:[v[d] for d in sorted(v)]} for k,v in data.items()]
 
 cache={}
 def memo(k,fn,ttl=1800):
