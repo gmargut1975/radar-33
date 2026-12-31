@@ -42,7 +42,7 @@ def manage(s,rows,today,stamp=None):
   except Exception:continue
   if not p>0:continue
   if abs(p/i['price']-1)>.45:
-   # Salto enorme: puede ser un dato erróneo. Próximas Nextil lo acepta si se confirma en otra sesión
+   # Salto enorme: puede ser un dato erróneo. Chicharros con futuro lo acepta si se confirma en otra sesión
    r=i.get('raro')
    if not(i.get('semilla') and r and x['day']>r[0] and abs(p/r[1]-1)<.2):
     if i.get('semilla') and not(r and r[0]==x['day']):i['raro']=[x['day'],p]
@@ -51,7 +51,7 @@ def manage(s,rows,today,stamp=None):
   i.pop('raro',None)
   i.update(price=p,day=x['day'],flag=x.get('error','Mantener'))
   if i.get('semilla'):
-   i['flag']='Próxima Nextil · mantener'
+   i['flag']='Chicharro con futuro · mantener'
    motivo=semillero.motivo_venta(x,i,p) if fresh(x['day']) and x['day']>i['entry'] else None
    if motivo:trade('Venta',x,i,p*i['qty'],motivo);del pos[t];sold.add(t)
    continue
@@ -59,7 +59,7 @@ def manage(s,rows,today,stamp=None):
   if fresh(x['day']) and x['day']>i['entry'] and (bad or 'n' in x and (x['pe']>=18 or not x['quality'])):
    trade('Venta',x,i,p*i['qty'],'Pérdidas, flujo de caja o patrimonio no positivos' if bad else 'PER ≥ 18' if x['pe']>=18 else 'Pierde calidad financiera')
    del pos[t];sold.add(t)
- # Próximas Nextil: compra hasta el objetivo por empresa y refuerza solo si subes el porcentaje
+ # Chicharros con futuro: compra hasta el objetivo por empresa y refuerza solo si subes el porcentaje
  hechas=s.setdefault('semillas',[]);objetivo=semillero.OBJETIVO;plan=[]
  logrado=s.setdefault('semobj',{t:2.5 for t in hechas}) # % ya comprado de cada una
  for x in rows:
@@ -87,7 +87,7 @@ def manage(s,rows,today,stamp=None):
    i=pos.get(t);refuerzo=bool(i)
    if i:i['qty']+=m/p;i['cost']+=m;i.update(price=p,day=x['day'],max=max(i.get('max',p),p))
    else:i=pos[t]=dict(qty=m/p,price=p,cost=m,entry=x['day'],day=x['day'],flag='Entrada',semilla=True,max=p);semillero.motivo_venta(x,i,p)
-   trade('Compra',x,dict(i,qty=m/p,refuerzo=refuerzo),m,f"Próximas Nextil · {'refuerzo' if refuerzo else 'entrada'} · {100*m/v0:.1f} % de la cartera")
+   trade('Compra',x,dict(i,qty=m/p,refuerzo=refuerzo),m,f"Chicharros con futuro · {'refuerzo' if refuerzo else 'entrada'} · {100*m/v0:.1f} % de la cartera")
    logrado[t]=objetivo if parte==1 else antes+(objetivo-antes)*parte
    if t not in hechas:hechas.append(t)
    x['why']='reforzada ahora' if refuerzo else 'comprada ahora'
@@ -134,6 +134,10 @@ if __name__=='__main__':
  except FileExistsError:sys.exit('Ya hay una revisión en marcha')
  import atexit;atexit.register(lambda:lock.unlink(missing_ok=True))
  s=json.loads(file.read_text()) if file.exists() else s
+ # El grupo se llamó antes de otra forma: actualiza el nombre en el historial guardado
+ cambia=lambda v:v.replace('Próximas Nextil · 2.4 %','Chicharros con futuro · 2.5 %').replace('Próximas Nextil','Chicharros con futuro')
+ for l in s['log']:l[-1]=cambia(l[-1])
+ for z in s.get('tesis',[]):z['s']=[[h,cambia(b)] for h,b in z['s']]
  rows=json.loads(Path('../work/data.json').read_text()) if '--initial' in sys.argv else scan()
  if sum(not x.get('error') for x in rows)<20:sys.exit('La fuente de precios no responde')
  stamp=time.strftime('%Y-%m-%d %H:%M')

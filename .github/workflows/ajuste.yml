@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       porcentaje:
-        description: 'Porcentaje para Próximas Nextil (10 a 40)'
+        description: 'Porcentaje para Chicharros con futuro (10 a 40)'
         required: true
         default: '10'
 permissions:
@@ -16,7 +16,7 @@ permissions:
 jobs:
   ajustar:
     # Solo el dueño del repositorio puede cambiarlo
-    if: github.event_name == 'workflow_dispatch' || (github.event.issue.user.login == github.repository_owner && startsWith(github.event.issue.title, 'Porcentaje Próximas Nextil:'))
+    if: github.event_name == 'workflow_dispatch' || (github.event.issue.user.login == github.repository_owner && startsWith(github.event.issue.title, 'Porcentaje Chicharros con futuro:'))
     runs-on: ubuntu-latest
     timeout-minutes: 5
     concurrency:
@@ -45,7 +45,7 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add ajustes.json
           if ! git diff --cached --quiet; then
-            git commit -m "Próximas Nextil: objetivo del $nuevo %"
+            git commit -m "Chicharros con futuro: objetivo del $nuevo %"
             git pull --rebase origin main
             git push origin HEAD:main
           fi

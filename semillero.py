@@ -1,4 +1,4 @@
-"""Próximas Nextil: empresas europeas en plena recuperación, elegidas a mano.
+"""Chicharros con futuro: empresas europeas en plena recuperación, elegidas a mano.
 Su porcentaje está en ajustes.json y tienen sus propias reglas de venta."""
 import json
 from pathlib import Path
@@ -64,7 +64,7 @@ def compra(x,precio,importe,total,stamp,refuerzo=False):
  f=LISTA[x['t']]
  return dict(tipo='Compra',t=x['t'],nombre=f['nombre'],fecha=stamp,s=[
   ['Qué hace la empresa',f"{f['nombre']} {f['hace']}."],
-  ['La idea',('Es un refuerzo: has subido el porcentaje del grupo. ' if refuerzo else '')+'Forma parte de «Próximas Nextil»: empresas que lo han pasado mal y empiezan a recuperarse. Aquí no compramos calidad probada, sino una mejora que todavía puede fallar.'],
+  ['La idea',('Es un refuerzo: has subido el porcentaje del grupo. ' if refuerzo else '')+'Forma parte de «Chicharros con futuro»: empresas que lo han pasado mal y empiezan a recuperarse. Aquí no compramos calidad probada, sino una mejora que todavía puede fallar.'],
   ['Qué está cambiando',f['giro']],['Cuánto se paga',f['precio']],['Qué puede salir mal',f['riesgo']],
   ['Cuándo venderíamos',f'Si pierde un {STOP*100:.0f} % (unos {eur(precio*(1-STOP))} por acción en esta compra), si llega a ganar un {GANANCIA*100:.0f} % y cae un {CAIDA*100:.0f} % desde su máximo, o si las próximas cuentas anuales muestran flujo de caja o patrimonio negativos.'],
   ['Cuánto invertimos',f'{eur(importe)}, el {n(100*importe/total)} % de la cartera. El objetivo del grupo es el {PESO} %, a partes iguales.'],
