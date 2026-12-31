@@ -1,12 +1,13 @@
 <!doctype html><html lang="es"><meta charset=utf-8><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="refresh" content="600"><meta name="robots" content="noindex"><title>Radar 33 · Cartera virtual</title>
 <style>
 *{box-sizing:border-box}body{margin:0 auto;padding:4vw;max-width:1220px;font:15px/1.5 system-ui;background:#f4f6f3;color:#163431}header,section,nav{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}header{font-weight:700}header b{font-size:23px}section{background:#103b36;color:#c5e1d8;padding:32px;border-radius:20px;margin:26px 0}strong{display:block;color:white;font-size:26px}section article:first-child strong{font-size:42px;color:#c5f788}nav{justify-content:start}button{border:none;background:none;border-radius:25px;padding:10px 17px;font:inherit;cursor:pointer;color:inherit}button.on{background:#163431;color:white}div{overflow:auto;background:white;border-radius:14px;max-height:58vh}table{width:100%;border-collapse:collapse;font-size:14px;text-align:left}th,td{padding:14px;border-bottom:1px solid #eef2ed}th{position:sticky;top:0;background:#e2ebe5}tr:hover{background:#f5faef}details,footer{margin-top:24px;color:#46605c}summary{cursor:pointer;font-weight:bold}h2{font-size:19px;margin-top:24px}
-</style>
+#tesis details{background:white;border-radius:14px;margin:10px 0;padding:16px 20px;color:inherit}#tesis summary{font-size:17px}#tesis small{font-weight:400;color:#46605c;font-size:13px}#tesis dl{margin:12px 0 0;max-width:70ch}#tesis dt{font-weight:700;margin-top:14px}#tesis dd{margin:3px 0 0}</style>
 <header><b>◎ Radar 33</b> @estado@ · @fecha@</header>
 <p id="control" hidden><button id="ya" style="background:#103b36;color:white">Revisar y comprar ahora</button> <span id="aviso" role="status"></span></p>
 <section><article>Patrimonio virtual<strong>@valor@</strong></article><article>Rentabilidad<strong>@ret@</strong></article><article>Efectivo<strong>@saldo@</strong></article><article>Empresas<strong>@num@ / 33</strong></article></section>
 <nav></nav>
 <main><h2>Cartera</h2>@cartera@</main>
+<main id="tesis"><h2>Tesis</h2><p>El motivo de cada compra y venta, explicado paso a paso. Son textos automáticos hechos con los datos que usa el bot. Sirven para aprender, no son recomendaciones.</p>@tesis@</main>
 <main><h2>Operaciones</h2>@diario@</main>
 <main><h2>Análisis</h2><p>@datos@ · Ordenadas por puntuación de Radar Global</p>@lista@</main>
 <main><h2>Evolución</h2>@historial@</main>

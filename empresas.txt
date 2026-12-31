@@ -1,0 +1,130 @@
+ITX.MC|Inditex|vende ropa en todo el mundo con marcas como Zara, Massimo Dutti o Bershka|consumo
+AMS.MC|Amadeus|gestiona con su tecnología reservas de aerolíneas, hoteles y agencias de viajes|viajes
+AENA.MC|Aena|gestiona los aeropuertos españoles y participa en otros en el extranjero|viajes
+FER.MC|Ferrovial|construye y explota infraestructuras, sobre todo autopistas de peaje|industria
+IBE.MC|Iberdrola|produce y distribuye electricidad, con mucho peso de las renovables|electricas
+LOG.MC|Logista|distribuye tabaco, medicamentos y otros productos a comercios|consumo
+VIS.MC|Viscofan|fabrica envolturas para salchichas y embutidos|consumo
+ROVI.MC|Rovi|desarrolla y fabrica medicamentos, propios y para terceros|salud
+ELE.MC|Endesa|produce y vende electricidad y gas en España y Portugal|electricas
+REP.MC|Repsol|extrae y refina petróleo y vende combustibles y energía|materias
+ACX.MC|Acerinox|fabrica acero inoxidable|materias
+ASML.AS|ASML|fabrica las máquinas con las que se producen los chips más avanzados|chips
+AD.AS|Ahold Delhaize|tiene supermercados en Europa y Estados Unidos|consumo
+WKL.AS|Wolters Kluwer|vende información y software para médicos, abogados y asesores|software
+HEIA.AS|Heineken|fabrica cerveza y la vende en todo el mundo|consumo
+SAP.DE|SAP|vende programas de gestión para empresas|software
+SIE.DE|Siemens|vende automatización para fábricas, edificios y trenes|industria
+BMW.DE|BMW|fabrica coches y motos de gama alta|autos
+ADS.DE|Adidas|vende calzado y ropa deportiva|consumo
+DTE.DE|Deutsche Telekom|ofrece telefonía e internet en Europa y controla T-Mobile US|telecos
+MC.PA|LVMH|reúne marcas de lujo como Louis Vuitton, Dior o Moët|lujo
+OR.PA|L'Oréal|vende cosmética y productos de belleza|consumo
+RMS.PA|Hermès|vende artículos de lujo, sobre todo bolsos y piel|lujo
+AIR.PA|Airbus|fabrica aviones comerciales, helicópteros y equipos de defensa|industria
+SU.PA|Schneider Electric|vende equipos y software para gestionar la electricidad|industria
+DG.PA|Vinci|explota autopistas y aeropuertos y construye infraestructuras|industria
+ENI.MI|Eni|extrae y vende petróleo y gas|materias
+MONC.MI|Moncler|vende abrigos y ropa de lujo|lujo
+PRY.MI|Prysmian|fabrica cables para redes eléctricas y telecomunicaciones|industria
+ABI.BR|AB InBev|es una gran cervecera con marcas como Budweiser, Corona o Stella Artois|consumo
+JMT.LS|Jerónimo Martins|tiene supermercados en Polonia, Portugal y Colombia|consumo
+NOVN.SW|Novartis|desarrolla y vende medicamentos con receta|salud
+NESN.SW|Nestlé|vende alimentos, café y comida para mascotas|consumo
+ROP.SW|Roche|vende medicamentos y pruebas de diagnóstico|salud
+OMV.VI|OMV|produce petróleo y gas y fabrica productos químicos|materias
+AZN.L|AstraZeneca|desarrolla medicamentos, con mucho peso en cáncer|salud
+ULVR.L|Unilever|vende productos de higiene, hogar y alimentación|consumo
+REL.L|RELX|vende datos y herramientas a científicos, abogados y aseguradoras|software
+DGE.L|Diageo|vende bebidas como Johnnie Walker o Guinness|consumo
+GSK.L|GSK|vende vacunas y medicamentos|salud
+LSEG.L|London Stock Exchange Group|gestiona bolsas y vende datos financieros|software
+EXPN.L|Experian|vende información de crédito a bancos y empresas|software
+SHEL.L|Shell|extrae y vende petróleo y gas|materias
+RYA.IR|Ryanair|es una aerolínea de bajo coste con vuelos por Europa|viajes
+NOVO-B.CO|Novo Nordisk|fabrica medicamentos para la diabetes y la obesidad, como Ozempic y Wegovy|salud
+DSV.CO|DSV|organiza transporte y almacenamiento de mercancías|industria
+ATCO-A.ST|Atlas Copco|fabrica compresores y equipos industriales|industria
+VOLV-B.ST|Volvo|fabrica camiones, autobuses y maquinaria de obra|industria
+KNEBV.HE|Kone|instala y mantiene ascensores y escaleras mecánicas|industria
+NOKIA.HE|Nokia|vende equipos para redes de telecomunicaciones|hardware
+EQNR.OL|Equinor|extrae petróleo y gas, sobre todo en Noruega|materias
+DNP.WA|Dino Polska|tiene supermercados en Polonia|consumo
+PKN.WA|Orlen|refina petróleo y vende combustibles y energía en Europa central|materias
+ASELS.IS|Aselsan|fabrica electrónica militar en Turquía|industria
+HTO.AT|OTE|ofrece telefonía e internet en Grecia|telecos
+MSFT|Microsoft|vende Windows, Office y servicios en la nube|software
+AAPL|Apple|vende el iPhone, otros dispositivos y servicios digitales|hardware
+GOOGL|Alphabet|es dueña de Google y YouTube y vive sobre todo de la publicidad|software
+NVDA|Nvidia|diseña los chips más usados para inteligencia artificial|chips
+AMZN|Amazon|combina comercio por internet y servicios en la nube|software
+META|Meta|es dueña de Facebook, Instagram y WhatsApp y vive de la publicidad|software
+V|Visa|gestiona una red mundial de pagos con tarjeta|pagos
+MA|Mastercard|gestiona una red mundial de pagos con tarjeta|pagos
+COST|Costco|tiene grandes almacenes en los que se compra pagando una cuota de socio|consumo
+HD|Home Depot|vende materiales de bricolaje y reforma|consumo
+PEP|PepsiCo|vende refrescos y aperitivos|consumo
+KO|Coca-Cola|vende refrescos y otras bebidas|consumo
+PG|Procter & Gamble|vende productos de higiene y limpieza|consumo
+ADBE|Adobe|vende programas de diseño y documentos como Photoshop o Acrobat|software
+QCOM|Qualcomm|diseña chips para móviles y cobra por patentes de comunicación|chips
+CSCO|Cisco|vende equipos y software para redes|hardware
+TXN|Texas Instruments|fabrica chips para la industria y los coches|chips
+AMAT|Applied Materials|vende máquinas para fabricar chips|chips
+LRCX|Lam Research|vende máquinas para fabricar chips|chips
+CRM|Salesforce|vende software para gestionar clientes y ventas|software
+BKNG|Booking|gestiona reservas de alojamientos y viajes por internet|viajes
+NFLX|Netflix|ofrece series y películas por suscripción|software
+NKE|Nike|vende calzado y ropa deportiva|consumo
+CAT|Caterpillar|fabrica maquinaria de construcción y minería|industria
+CNR.TO|Canadian National|transporta mercancías por ferrocarril en Norteamérica|industria
+CSU.TO|Constellation Software|compra y gestiona pequeñas empresas de software especializado|software
+ATD.TO|Couche-Tard|tiene tiendas de conveniencia y gasolineras como Circle K|consumo
+WCN.TO|Waste Connections|recoge y trata residuos|industria
+WALMEX.MX|Walmart de México|tiene supermercados y tiendas en México y Centroamérica|consumo
+FEMSAUBD.MX|Femsa|tiene las tiendas Oxxo y embotella Coca-Cola|consumo
+WEGE3.SA|WEG|fabrica motores y equipos eléctricos|industria
+VALE3.SA|Vale|extrae mineral de hierro y otros metales|materias
+PETR4.SA|Petrobras|extrae petróleo en Brasil y está controlada por el Estado|materias
+ABEV3.SA|Ambev|vende cerveza y refrescos en América Latina|consumo
+COPEC.SN|Empresas Copec|vende combustibles y productos forestales|materias
+YPFD.BA|YPF|extrae y refina petróleo y gas en Argentina|materias
+7203.T|Toyota|fabrica coches, con mucho peso de los híbridos|autos
+6758.T|Sony|vende videojuegos, música, cine y sensores de imagen|hardware
+7974.T|Nintendo|crea consolas y videojuegos|hardware
+8035.T|Tokyo Electron|vende máquinas para fabricar chips|chips
+6861.T|Keyence|vende sensores y sistemas de medición para fábricas|industria
+9983.T|Fast Retailing|vende ropa y es dueña de Uniqlo|consumo
+005930.KS|Samsung Electronics|fabrica chips de memoria, móviles y electrodomésticos|chips
+000660.KS|SK Hynix|fabrica chips de memoria|chips
+2330.TW|TSMC|fabrica chips para otras empresas, como Apple o Nvidia|chips
+2317.TW|Foxconn|monta productos electrónicos para otras marcas, como Apple|hardware
+0700.HK|Tencent|es dueña de WeChat y una de las mayores empresas de videojuegos|china
+9988.HK|Alibaba|gestiona tiendas por internet y servicios en la nube en China|china
+3690.HK|Meituan|reparte comida y ofrece servicios locales en China|china
+600519.SS|Kweichow Moutai|fabrica el licor de lujo más conocido de China|china
+300750.SZ|CATL|fabrica baterías para coches eléctricos y almacenamiento de energía|china
+TCS.NS|Tata Consultancy Services|ofrece servicios informáticos a empresas de todo el mundo|servicios
+INFY.NS|Infosys|ofrece servicios informáticos a empresas de todo el mundo|servicios
+RELIANCE.NS|Reliance Industries|combina petróleo, telefonía y tiendas en India|materias
+ITC.NS|ITC|vende tabaco y alimentos en India|consumo
+HINDUNILVR.NS|Hindustan Unilever|vende productos de higiene y alimentación en India|consumo
+Z74.SI|Singtel|ofrece telefonía e internet en Singapur y otros países asiáticos|telecos
+C6L.SI|Singapore Airlines|es una aerolínea con sede en Singapur|viajes
+TLKM.JK|Telkom Indonesia|ofrece telefonía e internet en Indonesia|telecos
+CPALL.BK|CP All|gestiona las tiendas 7-Eleven en Tailandia|consumo
+JFC.PS|Jollibee|gestiona restaurantes de comida rápida|consumo
+BHP.AX|BHP|extrae hierro, cobre y otros minerales|materias
+CSL.AX|CSL|fabrica tratamientos a partir de plasma sanguíneo y vacunas|salud
+WOW.AX|Woolworths Group|tiene supermercados en Australia y Nueva Zelanda|consumo
+WES.AX|Wesfarmers|tiene cadenas de tiendas en Australia, como Bunnings|consumo
+REA.AX|REA Group|gestiona portales de anuncios inmobiliarios|software
+FPH.NZ|Fisher & Paykel Healthcare|fabrica equipos médicos para respirar mejor|salud
+NPN.JO|Naspers|invierte en empresas de internet y tiene una participación indirecta en Tencent|china
+MTN.JO|MTN|ofrece telefonía móvil en África|telecos
+SHP.JO|Shoprite|tiene supermercados en África|consumo
+2222.SR|Saudi Aramco|extrae petróleo y está controlada por el Estado saudí|materias
+2010.SR|SABIC|fabrica productos químicos y plásticos|materias
+EAND.AE|e&|ofrece telefonía e internet en Oriente Medio y otros mercados|telecos
+NICE.TA|NICE|vende software para atención al cliente y para detectar fraudes financieros|software
+SWDY.CA|Elsewedy Electric|fabrica cables y equipos eléctricos|industria

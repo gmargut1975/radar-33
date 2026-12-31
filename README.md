@@ -23,3 +23,6 @@ Para pararlo: **Actions → Radar 33 → ··· → Disable workflow**.
 `CAPITAL` es la base para calcular la rentabilidad. No lo cambies con la simulación en marcha.
 
 Precios de Yahoo Finance, con posible retraso y sin garantía. Sin impuestos ni dividendos.
+
+## Tesis de inversión
+Cada compra y cada venta genera una explicación didáctica en la pestaña **Tesis**: qué hace la empresa, por qué parecía barata, qué puede salir mal y cuándo se vendería. En las ventas añade el resultado y qué se aprende. Las escribe `tesis.py` con los datos usados por el bot; `empresas.txt` contiene la descripción de cada empresa.

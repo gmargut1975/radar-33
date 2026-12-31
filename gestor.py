@@ -1,5 +1,5 @@
 from consulta import *
-import sys,html,time
+import sys,html,time,tesis
 E=html.escape
 CAPITAL=750 # euros iniciales
 MIN_PRECIO,MAX_PRECIO=.10,1000 # euros por acción
@@ -27,6 +27,9 @@ def manage(s,rows,today,stamp=None):
   s['cash']=max(0,s['cash']+(m if side=='Venta' else -m)-fee)
   reason+=f' · comisión {fee:.3f} €'
   s['log'].append([stamp or today,x['day'],side,x['t'],i['qty'],i['price'],m,reason])
+  T=s.setdefault('tesis',[])
+  if side=='Venta':T.append(tesis.venta(x,i,i['price'],reason,stamp or today,COMISION,next((z for z in reversed(T) if z['t']==x['t'] and z['tipo']=='Compra'),None)))
+  else:T.append(tesis.compra(x,i['price'],m,total(),stamp or today,len(T)))
  for x in rows:
   if not x.get('error'):score(x)
   t=x['t']
@@ -55,14 +58,19 @@ def manage(s,rows,today,stamp=None):
   i=pos[t]=dict(qty=qty,price=p,cost=m,entry=x['day'],day=x['day'],flag='Entrada')
   trade('Compra',x,i,m,f"{x['n']} puntos · margen {x['a']:.1f} % · peso objetivo {w:.2f} %"+(' · fallo tolerado: '+x['note'] if x['note'] else ''))
   x['why']='Comprada ahora'
+ T=s.setdefault('tesis',[])
+ for x in rows:
+  if x['t'] in pos and 'n' in x and not any(z['t']==x['t'] and z['tipo']=='Compra' for z in T):
+   i=pos[x['t']];T.append(tesis.compra(x,i['cost']/i['qty'],i['cost'],total(),stamp or today,len(T),True))
  s['series'][today]=total()
 def render(s,rows,today,stamp=None):
  money=lambda v:f'{v:.2f} €'.replace('.',',')
  def table(head,body):
   return '<div><table><tr>'+''.join('<th>'+v+'</th>' for v in head.split('|'))+'</tr>'+(''.join('<tr>'+''.join('<td>'+E(str(v))+'</td>' for v in row)+'</tr>' for row in body) or '<tr><td colspan="9">Sin movimientos por ahora</td></tr>')+'</table></div>'
+ fichas=''.join(f"<details><summary>{E(z['tipo'])} · {E(z['nombre'])} <small>{E(z['t'])} · {E(z['fecha'])}</small></summary><dl>"+''.join(f'<dt>{E(h)}</dt><dd>{E(b)}</dd>' for h,b in z['s'])+'</dl></details>' for z in reversed(s.get('tesis',[]))) or '<p>Aparecerán con la próxima revisión.</p>'
  v=s['series'][today];pos=s['pos'];good=sum('n' in x for x in rows)
  page=Path('panel.txt').read_text(encoding='utf8')
- for key,val in dict(fecha=stamp or today,valor=money(v),saldo=money(s['cash']),ret=f'{100*(v/CAPITAL-1):+.2f} %',num=len(pos),datos=f'{good} de {len(rows)} evaluadas',estado='Finalizado' if today>=end else 'Simulación',cartera=table('Empresa|Acciones|Coste|Valor|Peso|Fecha precio|Decisión',[(t,round(i['qty'],7),money(i['cost']),money(m:=i['qty']*i['price']),f'{100*m/v:.2f} %',i['day'],i['flag']) for t,i in pos.items()]),diario=table('Registro|Cotización|Tipo|Empresa|Acciones|Precio EUR|Importe|Motivo',[(d,b,c,t,round(q,7),round(p,5),money(m),r) for d,b,c,t,q,p,m,r in reversed(s['log'])]),lista=table('Símbolo|Empresa|Puntos|Margen|Cotización|Resultado',[(x['t'],x.get('name','—'),x.get('n','—'),f"{x['a']:.1f} %" if 'a'in x else '—',x.get('day','—'),x.get('error') or x['why'] or 'Cumple') for x in rows]),historial=table('Fecha|Patrimonio|Rentabilidad',[(d,money(m),f'{100*(m/CAPITAL-1):+.2f} %') for d,m in reversed(s['series'].items())])).items():page=page.replace('@'+key+'@',str(val))
+ for key,val in dict(tesis=fichas,fecha=stamp or today,valor=money(v),saldo=money(s['cash']),ret=f'{100*(v/CAPITAL-1):+.2f} %',num=len(pos),datos=f'{good} de {len(rows)} evaluadas',estado='Finalizado' if today>=end else 'Simulación',cartera=table('Empresa|Acciones|Coste|Valor|Peso|Fecha precio|Decisión',[(t,round(i['qty'],7),money(i['cost']),money(m:=i['qty']*i['price']),f'{100*m/v:.2f} %',i['day'],i['flag']) for t,i in pos.items()]),diario=table('Registro|Cotización|Tipo|Empresa|Acciones|Precio EUR|Importe|Motivo',[(d,b,c,t,round(q,7),round(p,5),money(m),r) for d,b,c,t,q,p,m,r in reversed(s['log'])]),lista=table('Símbolo|Empresa|Puntos|Margen|Cotización|Resultado',[(x['t'],x.get('name','—'),x.get('n','—'),f"{x['a']:.1f} %" if 'a'in x else '—',x.get('day','—'),x.get('error') or x['why'] or 'Cumple') for x in rows]),historial=table('Fecha|Patrimonio|Rentabilidad',[(d,money(m),f'{100*(m/CAPITAL-1):+.2f} %') for d,m in reversed(s['series'].items())])).items():page=page.replace('@'+key+'@',str(val))
  Path('panel.tmp').write_text(page,encoding='utf8');os.replace('panel.tmp','Radar33.html')
 end='2027-12-26'
 if __name__=='__main__':
