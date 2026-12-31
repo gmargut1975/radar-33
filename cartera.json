@@ -1,5 +1,5 @@
 {
-  "cash": 469.9416,
+  "cash": 415.616125,
   "pos": {
     "NICE.TA": {
       "qty": 0.8256596106343466,
@@ -23,7 +23,7 @@
       "cost": 47.35,
       "entry": "2026-12-31",
       "day": "2026-12-31",
-      "flag": "Fuente incompleta o no disponible"
+      "flag": "Mantener"
     },
     "NOVO-B.CO": {
       "qty": 1.1610782671944249,
@@ -35,7 +35,7 @@
     },
     "QCOM": {
       "qty": 0.2681475920293373,
-      "price": 151.39872,
+      "price": 151.382682,
       "cost": 40.58,
       "entry": "2026-12-30",
       "day": "2026-12-30",
@@ -48,6 +48,14 @@
       "entry": "2026-12-31",
       "day": "2026-12-31",
       "flag": "Mantener"
+    },
+    "6861.T": {
+      "qty": 0.5998782310289478,
+      "price": 90.335,
+      "cost": 54.19,
+      "entry": "2026-12-30",
+      "day": "2026-12-30",
+      "flag": "Entrada"
     }
   },
   "log": [
@@ -110,6 +118,16 @@
       30.389954999999997,
       33.62,
       "77 puntos \u00b7 margen 24.6 % \u00b7 peso objetivo 4.49 % \u00b7 fallo tolerado: ca\u00edda fuera del 15\u201345 % \u00b7 comisi\u00f3n 0.084 \u20ac"
+    ],
+    [
+      "2026-12-31 12:13",
+      "2026-12-30",
+      "Compra",
+      "6861.T",
+      0.5998782310289478,
+      90.335,
+      54.19,
+      "80 puntos \u00b7 margen 52.9 % \u00b7 peso objetivo 7.23 % \u00b7 fallo tolerado: ca\u00edda fuera del 15\u201345 % \u00b7 comisi\u00f3n 0.135 \u20ac"
     ]
   ],
   "series": {
@@ -118,7 +136,7 @@
     "2026-12-28": 750,
     "2026-12-29": 750,
     "2026-12-30": 750,
-    "2026-12-31": 749.6693104712738
+    "2026-12-31": 749.5295349201928
   },
   "tesis": [
     {
@@ -358,6 +376,98 @@
         [
           "Nota",
           "Esta explicaci\u00f3n se escribi\u00f3 despu\u00e9s de la compra. Las cifras de la empresa son del 2026-12-31 12:11 y pueden variar un poco respecto a las del momento de comprar."
+        ]
+      ]
+    },
+    {
+      "tipo": "Compra",
+      "t": "6861.T",
+      "nombre": "Keyence",
+      "fecha": "2026-12-31 12:13",
+      "s": [
+        [
+          "Qu\u00e9 hace la empresa",
+          "Keyence vende sensores y sistemas de medici\u00f3n para f\u00e1bricas."
+        ],
+        [
+          "La idea",
+          "Keyence gana dinero y sus ventas y beneficios han crecido en los \u00faltimos tres a\u00f1os, pero su precio sigue siendo bajo comparado con lo que gana. Compramos porque pensamos que el mercado puede estar siendo demasiado pesimista."
+        ],
+        [
+          "Por qu\u00e9 parece barata",
+          "Pagamos unos 8,5 \u20ac por cada euro que gana al a\u00f1o. El bot toma 18 \u20ac como precio razonable, as\u00ed que compra con un margen del 53 %. Ese 18 es una suposici\u00f3n igual para todas, no una verdad: algunas empresas merecen menos."
+        ],
+        [
+          "Por qu\u00e9 parece un buen negocio",
+          "Gana unos 13 \u20ac al a\u00f1o por cada 100 \u20ac invertidos en su negocio. De cada 100 \u20ac que vende, 51 \u20ac quedan como beneficio de su actividad. Sus ventas crecen un 8,2 % anual y su beneficio por acci\u00f3n, un 7 %. Adem\u00e1s, no parece tener deuda (deuda estimada, porque la fuente no la daba) y gener\u00f3 caja en 4 de los \u00faltimos 4 a\u00f1os."
+        ],
+        [
+          "Por qu\u00e9 ahora",
+          "Ha subido un 46 % desde su m\u00ednimo del \u00faltimo a\u00f1o. Se\u00f1ales a favor: cotiza por encima de su media de 20 d\u00edas, cotiza por encima de su media de 50 d\u00edas, su \u00faltimo m\u00ednimo es m\u00e1s alto que el anterior. En contra: no cumple una de las cuatro condiciones t\u00e9cnicas (ca\u00edda fuera del 15\u201345 %). El bot permite un fallo, pero hace la compra algo menos s\u00f3lida."
+        ],
+        [
+          "Qu\u00e9 puede salir mal",
+          "Lo que m\u00e1s puede da\u00f1ar a esta empresa: una econom\u00eda m\u00e1s d\u00e9bil, que lleve a sus clientes a retrasar pedidos e inversiones. El bot no lee noticias ni sabe por qu\u00e9 el mercado la valora tan poco. Con dinero real, averiguarlo ser\u00eda el primer paso."
+        ],
+        [
+          "Cu\u00e1ndo vender\u00edamos",
+          "Si el precio llega a 18 veces el beneficio, hoy unos 191,64 \u20ac por acci\u00f3n frente a 90,33 \u20ac de ahora. Tambi\u00e9n si empeoran la deuda, la rentabilidad, el crecimiento o la caja, aunque sea con p\u00e9rdidas. No es una previsi\u00f3n: puede no llegar nunca."
+        ],
+        [
+          "Cu\u00e1nto invertimos",
+          "54,19 \u20ac, el 7,2 % de la cartera. Cuantos m\u00e1s puntos (80 de 100) y m\u00e1s margen, m\u00e1s compra, con un tope del 10 %."
+        ],
+        [
+          "Para aprender \u00b7 Trampa de valor",
+          "Trampa de valor es una empresa que parece barata pero cuyo negocio se deteriora. El beneficio cae despu\u00e9s y resulta que no era tan barata."
+        ]
+      ]
+    },
+    {
+      "tipo": "Compra",
+      "t": "0700.HK",
+      "nombre": "Tencent",
+      "fecha": "2026-12-31 12:13",
+      "s": [
+        [
+          "Qu\u00e9 hace la empresa",
+          "Tencent es due\u00f1a de WeChat y una de las mayores empresas de videojuegos."
+        ],
+        [
+          "La idea",
+          "Tencent gana dinero y sus ventas y beneficios han crecido en los \u00faltimos tres a\u00f1os, pero su acci\u00f3n cuesta un 45 % menos que en su mejor momento del \u00faltimo a\u00f1o. Compramos porque pensamos que el mercado puede estar siendo demasiado pesimista."
+        ],
+        [
+          "Por qu\u00e9 parece barata",
+          "Pagamos unos 12 \u20ac por cada euro que gana al a\u00f1o. El bot toma 18 \u20ac como precio razonable, as\u00ed que compra con un margen del 33 %. Ese 18 es una suposici\u00f3n igual para todas, no una verdad: algunas empresas merecen menos."
+        ],
+        [
+          "Por qu\u00e9 parece un buen negocio",
+          "Gana unos 14 \u20ac al a\u00f1o por cada 100 \u20ac invertidos en su negocio. De cada 100 \u20ac que vende, 33 \u20ac quedan como beneficio de su actividad. Sus ventas crecen un 10,7 % anual y su beneficio por acci\u00f3n, un 8,2 %. Adem\u00e1s, debe 34 \u20ac por cada 100 \u20ac de patrimonio (deuda estimada, porque la fuente no la daba) y gener\u00f3 caja en 4 de los \u00faltimos 4 a\u00f1os."
+        ],
+        [
+          "Por qu\u00e9 ahora",
+          "Ha subido un 5 % desde su m\u00ednimo del \u00faltimo a\u00f1o. Se\u00f1ales a favor: cotiza por encima de su media de 20 d\u00edas, la ca\u00edda est\u00e1 perdiendo fuerza. En contra: no cumple una de las cuatro condiciones t\u00e9cnicas (rebote \u2264 5 %). El bot permite un fallo, pero hace la compra algo menos s\u00f3lida."
+        ],
+        [
+          "Qu\u00e9 puede salir mal",
+          "Lo que m\u00e1s puede da\u00f1ar a esta empresa: decisiones del gobierno chino, tensiones comerciales y una econom\u00eda china m\u00e1s d\u00e9bil. El bot no lee noticias ni sabe por qu\u00e9 el mercado la valora tan poco. Con dinero real, averiguarlo ser\u00eda el primer paso."
+        ],
+        [
+          "Cu\u00e1ndo vender\u00edamos",
+          "Si el precio llega a 18 veces el beneficio, hoy unos 63,39 \u20ac por acci\u00f3n frente a 42,18 \u20ac de ahora. Tambi\u00e9n si empeoran la deuda, la rentabilidad, el crecimiento o la caja, aunque sea con p\u00e9rdidas. No es una previsi\u00f3n: puede no llegar nunca."
+        ],
+        [
+          "Cu\u00e1nto invertimos",
+          "47,35 \u20ac, el 6,3 % de la cartera. Cuantos m\u00e1s puntos (84 de 100) y m\u00e1s margen, m\u00e1s compra, con un tope del 10 %."
+        ],
+        [
+          "Para aprender \u00b7 RSI",
+          "RSI es un term\u00f3metro de 0 a 100 de la velocidad de las subidas y bajadas. Muy alto indica que ha subido deprisa; muy bajo, que ha ca\u00eddo deprisa. No predice el futuro."
+        ],
+        [
+          "Nota",
+          "Esta explicaci\u00f3n se escribi\u00f3 despu\u00e9s de la compra. Las cifras de la empresa son del 2026-12-31 12:13 y pueden variar un poco respecto a las del momento de comprar."
         ]
       ]
     }
