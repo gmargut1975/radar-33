@@ -3,7 +3,7 @@
   "pos": {
     "NICE.TA": {
       "qty": 0.8256596106343466,
-      "price": 80.24520000000001,
+      "price": 80.36000000000001,
       "cost": 66.4,
       "entry": "2026-12-31",
       "day": "2026-12-31",
@@ -19,7 +19,7 @@
     },
     "0700.HK": {
       "qty": 1.1226449942836385,
-      "price": 42.282360000000004,
+      "price": 42.317420000000006,
       "cost": 47.35,
       "entry": "2026-12-31",
       "day": "2026-12-31",
@@ -35,7 +35,7 @@
     },
     "QCOM": {
       "qty": 0.2681475920293373,
-      "price": 151.053718,
+      "price": 150.27580500000002,
       "cost": 40.58,
       "entry": "2026-12-30",
       "day": "2026-12-31",
@@ -43,7 +43,7 @@
     },
     "300750.SZ": {
       "qty": 1.1062866002927612,
-      "price": 30.454386000000003,
+      "price": 30.475863,
       "cost": 33.62,
       "entry": "2026-12-31",
       "day": "2026-12-31",
@@ -51,11 +51,11 @@
     },
     "KOA.OL": {
       "qty": 92.86330165211443,
-      "price": 0.201802,
+      "price": 0.202016,
       "cost": 18.74,
       "entry": "2026-12-30",
       "day": "2026-12-30",
-      "flag": "Pr\u00f3xima Nextil \u00b7 mantener",
+      "flag": "Chicharro con futuro \u00b7 mantener",
       "semilla": true,
       "fy": "2025-12-31"
     },
@@ -65,7 +65,7 @@
       "cost": 18.74,
       "entry": "2026-12-30",
       "day": "2026-12-30",
-      "flag": "Pr\u00f3xima Nextil \u00b7 mantener",
+      "flag": "Chicharro con futuro \u00b7 mantener",
       "semilla": true,
       "fy": "2025-12-31"
     },
@@ -75,7 +75,7 @@
       "cost": 18.74,
       "entry": "2026-12-30",
       "day": "2026-12-30",
-      "flag": "Pr\u00f3xima Nextil \u00b7 mantener",
+      "flag": "Chicharro con futuro \u00b7 mantener",
       "semilla": true,
       "fy": "2025-12-31"
     },
@@ -85,7 +85,7 @@
       "cost": 18.74,
       "entry": "2026-12-31",
       "day": "2026-12-31",
-      "flag": "Pr\u00f3xima Nextil \u00b7 mantener",
+      "flag": "Chicharro con futuro \u00b7 mantener",
       "semilla": true,
       "fy": "2025-12-31"
     }
@@ -159,7 +159,7 @@
       92.86330165211443,
       0.201802,
       18.74,
-      "Pr\u00f3ximas Nextil \u00b7 2.4 % de la cartera \u00b7 comisi\u00f3n 0.047 \u20ac"
+      "Chicharros con futuro \u00b7 2.5 % de la cartera \u00b7 comisi\u00f3n 0.047 \u20ac"
     ],
     [
       "2026-12-31 16:51",
@@ -169,7 +169,7 @@
       2.3164400494437576,
       8.09,
       18.74,
-      "Pr\u00f3ximas Nextil \u00b7 2.4 % de la cartera \u00b7 comisi\u00f3n 0.047 \u20ac"
+      "Chicharros con futuro \u00b7 2.5 % de la cartera \u00b7 comisi\u00f3n 0.047 \u20ac"
     ],
     [
       "2026-12-31 16:51",
@@ -179,7 +179,7 @@
       3.7479999999999998,
       5.0,
       18.74,
-      "Pr\u00f3ximas Nextil \u00b7 2.4 % de la cartera \u00b7 comisi\u00f3n 0.047 \u20ac"
+      "Chicharros con futuro \u00b7 2.5 % de la cartera \u00b7 comisi\u00f3n 0.047 \u20ac"
     ],
     [
       "2026-12-31 16:51",
@@ -189,7 +189,7 @@
       4.5651644336175385,
       4.105,
       18.74,
-      "Pr\u00f3ximas Nextil \u00b7 2.4 % de la cartera \u00b7 comisi\u00f3n 0.047 \u20ac"
+      "Chicharros con futuro \u00b7 2.5 % de la cartera \u00b7 comisi\u00f3n 0.047 \u20ac"
     ]
   ],
   "series": {
@@ -198,7 +198,7 @@
     "2026-12-28": 750,
     "2026-12-29": 750,
     "2026-12-30": 750,
-    "2026-12-31": 749.4975923969525
+    "2026-12-31": 749.4667750198628
   },
   "tesis": [
     {
@@ -501,7 +501,7 @@
         ],
         [
           "La idea",
-          "Forma parte de \u00abPr\u00f3ximas Nextil\u00bb: empresas que lo han pasado mal y empiezan a recuperarse. Aqu\u00ed no compramos calidad probada, sino una mejora que todav\u00eda puede fallar."
+          "Forma parte de \u00abChicharros con futuro\u00bb: empresas que lo han pasado mal y empiezan a recuperarse. Aqu\u00ed no compramos calidad probada, sino una mejora que todav\u00eda puede fallar."
         ],
         [
           "Qu\u00e9 est\u00e1 cambiando",
@@ -545,7 +545,7 @@
         ],
         [
           "La idea",
-          "Forma parte de \u00abPr\u00f3ximas Nextil\u00bb: empresas que lo han pasado mal y empiezan a recuperarse. Aqu\u00ed no compramos calidad probada, sino una mejora que todav\u00eda puede fallar."
+          "Forma parte de \u00abChicharros con futuro\u00bb: empresas que lo han pasado mal y empiezan a recuperarse. Aqu\u00ed no compramos calidad probada, sino una mejora que todav\u00eda puede fallar."
         ],
         [
           "Qu\u00e9 est\u00e1 cambiando",
@@ -589,7 +589,7 @@
         ],
         [
           "La idea",
-          "Forma parte de \u00abPr\u00f3ximas Nextil\u00bb: empresas que lo han pasado mal y empiezan a recuperarse. Aqu\u00ed no compramos calidad probada, sino una mejora que todav\u00eda puede fallar."
+          "Forma parte de \u00abChicharros con futuro\u00bb: empresas que lo han pasado mal y empiezan a recuperarse. Aqu\u00ed no compramos calidad probada, sino una mejora que todav\u00eda puede fallar."
         ],
         [
           "Qu\u00e9 est\u00e1 cambiando",
@@ -633,7 +633,7 @@
         ],
         [
           "La idea",
-          "Forma parte de \u00abPr\u00f3ximas Nextil\u00bb: empresas que lo han pasado mal y empiezan a recuperarse. Aqu\u00ed no compramos calidad probada, sino una mejora que todav\u00eda puede fallar."
+          "Forma parte de \u00abChicharros con futuro\u00bb: empresas que lo han pasado mal y empiezan a recuperarse. Aqu\u00ed no compramos calidad probada, sino una mejora que todav\u00eda puede fallar."
         ],
         [
           "Qu\u00e9 est\u00e1 cambiando",
