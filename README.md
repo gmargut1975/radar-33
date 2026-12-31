@@ -5,7 +5,8 @@ Simulación de una cartera con **750 € ficticios**, del 26/12/2026 al 26/12/20
 **No usa dinero real ni puede enviar órdenes a ningún bróker. No es asesoramiento financiero.**
 
 ## Cómo funciona
-- `.github/workflows/radar.yml` lanza `gestor.py` a los minutos 7 y 37 de cada hora. GitHub puede retrasar o saltarse alguna revisión.
+- `.github/workflows/radar.yml` ejecuta `gestor.py` y deja en cola la siguiente revisión para 30 minutos después, día y noche. La espera usa el temporizador del entorno `espera` (Settings → Environments): no lo borres.
+- El horario programado de GitHub (minutos 11 y 41) queda como reserva, por si se corta la cadena.
 - `cartera.json` guarda efectivo, posiciones y operaciones. Cada revisión queda en el historial de commits.
 - `universo.txt` es la lista de empresas, con símbolos de Yahoo Finance.
 
