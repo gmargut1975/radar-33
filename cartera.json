@@ -3,11 +3,11 @@
   "pos": {
     "NICE.TA": {
       "qty": 0.8256596106343466,
-      "price": 80.39247999999999,
+      "price": 80.30827000000001,
       "cost": 66.4,
       "entry": "2026-12-31",
       "day": "2027-01-01",
-      "flag": "\u00daltimo valor disponible"
+      "flag": "Mantener"
     },
     "RYA.IR": {
       "qty": 1.800530906332954,
@@ -15,7 +15,7 @@
       "cost": 47.48,
       "entry": "2026-12-31",
       "day": "2026-12-31",
-      "flag": "\u00daltimo valor disponible"
+      "flag": "Mantener"
     },
     "0700.HK": {
       "qty": 1.1226449942836385,
@@ -23,7 +23,7 @@
       "cost": 47.35,
       "entry": "2026-12-31",
       "day": "2026-12-31",
-      "flag": "\u00daltimo valor disponible"
+      "flag": "Mantener"
     },
     "NOVO-B.CO": {
       "qty": 1.1610782671944249,
@@ -31,7 +31,7 @@
       "cost": 43.93,
       "entry": "2026-12-30",
       "day": "2026-12-30",
-      "flag": "\u00daltimo valor disponible"
+      "flag": "Mantener"
     },
     "QCOM": {
       "qty": 0.2681475920293373,
@@ -39,7 +39,7 @@
       "cost": 40.58,
       "entry": "2026-12-30",
       "day": "2026-12-31",
-      "flag": "\u00daltimo valor disponible"
+      "flag": "Mantener"
     },
     "300750.SZ": {
       "qty": 1.1062866002927612,
@@ -47,7 +47,7 @@
       "cost": 33.62,
       "entry": "2026-12-31",
       "day": "2026-12-31",
-      "flag": "\u00daltimo valor disponible"
+      "flag": "Mantener"
     },
     "KOA.OL": {
       "qty": 92.86330165211443,
@@ -55,7 +55,7 @@
       "cost": 18.74,
       "entry": "2026-12-30",
       "day": "2026-12-30",
-      "flag": "\u00daltimo valor disponible",
+      "flag": "Chicharro con futuro \u00b7 mantener",
       "semilla": true,
       "fy": "2025-12-31"
     },
@@ -65,7 +65,7 @@
       "cost": 18.74,
       "entry": "2026-12-30",
       "day": "2026-12-30",
-      "flag": "\u00daltimo valor disponible",
+      "flag": "Chicharro con futuro \u00b7 mantener",
       "semilla": true,
       "fy": "2025-12-31"
     },
@@ -75,7 +75,7 @@
       "cost": 18.74,
       "entry": "2026-12-30",
       "day": "2026-12-30",
-      "flag": "\u00daltimo valor disponible",
+      "flag": "Chicharro con futuro \u00b7 mantener",
       "semilla": true,
       "fy": "2025-12-31"
     },
@@ -85,7 +85,7 @@
       "cost": 18.74,
       "entry": "2026-12-31",
       "day": "2026-12-31",
-      "flag": "\u00daltimo valor disponible",
+      "flag": "Chicharro con futuro \u00b7 mantener",
       "semilla": true,
       "fy": "2025-12-31"
     }
@@ -199,7 +199,7 @@
     "2026-12-29": 750,
     "2026-12-30": 750,
     "2026-12-31": 749.5426358681783,
-    "2027-01-01": 749.6268009668705
+    "2027-01-01": 749.5572721710589
   },
   "tesis": [
     {
